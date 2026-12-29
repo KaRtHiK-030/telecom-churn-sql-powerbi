@@ -4,7 +4,7 @@
 An end-to-end customer churn analysis for a telecom company covering **7,043 customers**. This project uses **Python** for data cleaning and feature engineering, **MySQL** for business-focused exploratory analysis, and **Power BI** for an interactive executive dashboard to identify key churn drivers and monthly revenue at risk.
 
 ## Dashboard Preview
-![Telecom Customer Churn Dashboard](screenshots/churn_dashboard.png)
+![Telecom Customer Churn Dashboard](screenshots/churn_dashboard.png?v=2)
 
 ## Key Metrics
 * **Total Customers:** 7,043
